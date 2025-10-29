@@ -1,0 +1,105 @@
+.a {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    align-items: center;
+    color: black;
+    cursor: pointer;
+    margin-top: 10px;
+    padding: 10px;
+}
+.logo {
+    font-size: 25px;
+    font-weight: 600;
+    color: black;
+    margin-left: 10px;
+}
+.button{
+    font-size: 18px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+    background-color: #EEEEEE;
+}
+.main1{
+    width: 1250px;
+    height: 500px;
+    margin: 10px;
+    background-image: url("https://images.pexels.com/photos/245240/pexels-photo-245240.jpeg");
+    background-position: center;
+    background-size: 1250px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+.h21{
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    margin-top: 70px;
+}
+.p17{
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    background-color: #EEEEEE;
+}
+/* Home.css */
+
+.account-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.account-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  min-width: 120px;
+  text-align: left;
+  border-radius: 4px;
+}
+
+.dropdown-menu div {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.dropdown-menu div:hover {
+  background-color: #f2f2f2;
+}
+
+.button {
+  margin-left: 10px;
+  padding: 8px 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}

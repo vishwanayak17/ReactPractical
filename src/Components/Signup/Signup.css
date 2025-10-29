@@ -1,0 +1,74 @@
+
+.h4 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.p1 {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.p1 span {
+  color: blue;
+  cursor: pointer;
+}
+
+.page {
+  width: 360px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.main2 {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main4,
+.main5,
+.main6,
+.main3{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.main4 label,
+.main5 label,
+.main6 label,
+.main3 label {
+  font-size: 14px;
+}
+
+.main4 input ,
+.main5 input,
+.main6 input,
+.main3 input{
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+}
+
+.main7 h4 {
+  background-color: blue;
+  color: white;
+  height: 35px;
+  padding-top: 6px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: pointer;
+}
